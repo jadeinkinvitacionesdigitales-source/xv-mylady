@@ -119,7 +119,3 @@ body{position:relative;isolation:isolate}
 .corona{margin:-4% 0}
 .noche{margin:16px 18px;padding:34px 16px;border:1px solid var(--champ);border-radius:140px 140px 18px 18px;box-shadow:0 0 0 5px var(--marfil),0 0 0 6px var(--champ)}
 .anfitriones,.retrato .frase{text-shadow:var(--halo)}
-
-.transporte{margin-top:30px}
-.transporte .icono-carruaje{width:150px;max-width:60%;display:block;margin:0 auto 10px}
-.transporte .caps{margin-top:18px}
