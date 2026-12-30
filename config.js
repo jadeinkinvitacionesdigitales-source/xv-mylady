@@ -6,5 +6,5 @@ window.INVITACION = {
   fechaTexto: "Sábado 16 de enero de 2027",
   hora: "9:00 p. m.",
   scriptUrl: "",
-  drive: ""
+  drive: "https://drive.google.com/drive/folders/1ZenAJWf31vVKOz6OBd52_HBtYAQLiVlF?usp=sharing"
 };
