@@ -5,6 +5,6 @@ window.INVITACION = {
   nombre: "Mylady Lizbeth",
   fechaTexto: "Sábado 16 de enero de 2027",
   hora: "9:00 p. m.",
-  scriptUrl: "",
+  scriptUrl: "https://script.google.com/macros/s/AKfycbxFQq20b6LFKnttxsKzePl4qLgT-s_Qf_rRZ6yUUomoNy-YyHldQBeOs7AojxGAKv8N/exec",
   drive: "https://drive.google.com/drive/folders/1ZenAJWf31vVKOz6OBd52_HBtYAQLiVlF?usp=sharing"
 };
